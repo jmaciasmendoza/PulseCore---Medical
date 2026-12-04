@@ -70,7 +70,7 @@ Designed for a **fast, secure, and organized** workflow in clinics, practices, a
 ## 🔗 Live Demo
 
 View the deployed app here:  
-**[🌐 View Medical Management System](https://jose-macias-code.github.io/PulseCore---Medical/#/)**
+**[🌐 View Medical Management System](https://jmaciasmendoza.github.io/PulseCore---Medical/)**
 
 ---
 
